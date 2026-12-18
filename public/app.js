@@ -1837,6 +1837,7 @@ async function aprofile(P) {
   </div>
   <div class="box" style="margin-top:14px"><h3>Log out</h3><small style="display:block;color:var(--mut);margin-bottom:12px">End your current administrator session</small><button class="lo-btn" onclick="logout()">Log out</button></div>`;
 }
+
 /* Complaints from commuters + broadcast notifications, together in one place inside Profile */
 async function ainbox(P) {
   P.innerHTML = '<div id="inbox-comps"></div><div id="inbox-notif" style="margin-top:16px"></div>';
